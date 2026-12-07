@@ -23,6 +23,9 @@ Why this line works:
 - The line is a good excuse because it blames a security policy, and
   nobody argues with a security policy. The lock did its job too
   well, and the employee paid the price for it.
+- It also works because the lock is the only suspect: no traffic, no
+  alarm clock, no snooze button — just a small metal box that decided
+  to enforce a password rotation policy without telling its owner.
 
 Prints the entry exactly as submitted.
 The entry is printed verbatim, exactly as the judge will read it.
